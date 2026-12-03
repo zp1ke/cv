@@ -27,7 +27,7 @@ Local tasks are defined in `mise.toml`. Run them from the repository root with `
 - `mise run preview-web` — preview the production build locally
 - `mise run install` — `npm install --include=dev` in `website/`
 
-`mise.toml` sets `NODE_ENV=production`. The install task passes `--include=dev` so `@astrojs/check` and TypeScript are still installed.
+`mise.toml` does not set `NODE_ENV`; a global `production` would make plain npm commands prune `@astrojs/check` and TypeScript. `astro build` sets production itself. The install task keeps `--include=dev` as a safeguard.
 
 ### Generators and full build
 

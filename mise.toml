@@ -3,8 +3,9 @@ node = "22.23.5"
 python = "3.14"
 
 [env]
-# Set NODE_ENV for website builds
-NODE_ENV = "production"
+# NODE_ENV is intentionally not set here: a global "production" makes plain
+# npm commands prune devDependencies (@astrojs/check, typescript).
+# `astro build` sets NODE_ENV=production itself.
 
 [tasks.build-en]
 description = "Build English resume PDF"

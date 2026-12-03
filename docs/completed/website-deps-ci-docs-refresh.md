@@ -83,7 +83,7 @@ Track progress with task lists: `[ ]` not started, `[x]` done. Update this table
 
 ### P2. Upgrade Astro off locked 5.16.5
 
-**Status: completed.** Registry re-check still showed `astro@7.4.13` (`engines.node >=22.23.4`) and `@astrojs/check@0.9.12` (peer `typescript@^5 || ^6`). The lockfile now has `astro@7.4.13`, `@astrojs/check@0.9.12`, and `typescript@5.9.3`. Node is pinned to `22.23.5`. `npm audit fix --force` was not used. `mise.toml` sets `NODE_ENV=production`, so the install task is `npm install --include=dev`; otherwise the checker is omitted and `astro check` cannot run.
+**Status: completed.** Registry re-check still showed `astro@7.4.13` (`engines.node >=22.23.4`) and `@astrojs/check@0.9.12` (peer `typescript@^5 || ^6`). The lockfile now has `astro@7.4.13`, `@astrojs/check@0.9.12`, and `typescript@5.9.3`. Node is pinned to `22.23.5`. `npm audit fix --force` was not used. `mise.toml` originally set `NODE_ENV=production`, which pruned the checker on plain npm commands; that global env was later removed (see `docs/code-review-2026-11-22.md` follow-up) and the install task keeps `--include=dev` as a safeguard. The lockfile was later patched in-range to `astro@7.4.14`.
 
 **Steps.**
 
