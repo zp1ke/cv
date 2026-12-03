@@ -19,14 +19,6 @@ Apr. 2017 - Present
 - Designed automated billing system and subscription management handling recurring payments and usage-based pricing
 
 ## Full-Stack Developer
-Logistiks | Ecuador (Remote)
-Apr. 2019 - Present
-
-- Developed Flutter-based logistics tracking mobile app with real-time GPS integration and route optimization
-- Built Spring Boot backend APIs managing fleet operations, delivery scheduling, and driver performance analytics
-- Implemented offline-first architecture enabling continued operations in areas with poor connectivity
-
-## Full-Stack Developer
 Telemédico | Ecuador
 Jun. 2019 - Mar. 2022
 

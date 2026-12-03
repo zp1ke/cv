@@ -14,7 +14,7 @@ No editar manualmente: usar scripts/generate-infojobs.py.
 **Sitio Web:** https://sp1ke.dev
 
 ## Extracto / Presentacion
-Senior Full-Stack Developer con más de 11 años construyendo aplicaciones empresariales escalables y plataformas SaaS. Fundé y escalé TuFacturero, plataforma nacional de facturación electrónica que sirve a miles de usuarios activos diarios en Ecuador. Actualmente liderando el desarrollo de EcuaFirma en Touwolf, entregando soluciones de firma digital críticas para instituciones financieras y entidades gubernamentales. Experto en backends Java/Spring Boot, aplicaciones móviles Flutter y frontends React. Buscando oportunidades remotas a nivel mundial para aprovechar experiencia en fintech, e-gobierno y sistemas distribuidos de alta escala.
+Senior Full-Stack Developer con más de 12 años construyendo aplicaciones empresariales escalables y plataformas SaaS. Fundé y escalé TuFacturero, plataforma nacional de facturación electrónica que sirve a miles de negocios en Ecuador. Actualmente liderando el desarrollo de EcuaFirma en Touwolf, entregando soluciones de firma digital críticas para instituciones financieras y entidades gubernamentales. Experto en backends Java/Spring Boot, aplicaciones móviles Flutter y frontends React. Buscando oportunidades remotas a nivel mundial para aprovechar experiencia en fintech, e-gobierno y sistemas distribuidos de alta escala.
 
 ## Experiencia
 
@@ -28,6 +28,7 @@ Senior Full-Stack Developer con más de 11 años construyendo aplicaciones empre
 - Construí app móvil Flutter multiplataforma permitiendo firma segura de documentos con autenticación biométrica y capacidades offline.
 - Implementé infraestructura PKI y sistema de gestión de certificados asegurando cumplimiento con regulaciones nacionales de firma digital.
 - Reduje tiempo de procesamiento de documentos en 60% mediante pipeline optimizado de renderizado PDF y cola de trabajos asíncrona.
+- Entregué Logistiks, proyecto logístico de Touwolf: app Flutter de seguimiento con GPS en tiempo real, optimización de rutas y operación offline-first, respaldada por APIs Spring Boot para operaciones de flota, programación de entregas y analítica de conductores.
 - Integré Infisical para gestión centralizada de secretos y credenciales, eliminando secretos hardcodeados y reduciendo el riesgo de exposición en todos los entornos.
 
 ### Fundador y Desarrollador Principal
@@ -40,15 +41,6 @@ Senior Full-Stack Developer con más de 11 años construyendo aplicaciones empre
 - Desarrollé integración en tiempo real con SRI asegurando 99.9% uptime para operaciones críticas de facturación.
 - Diseñé sistema de facturación automatizada y gestión de suscripciones manejando pagos recurrentes y precios basados en uso.
 - Alcancé rentabilidad en el primer año mediante ventas directas y alianzas estratégicas con firmas contables.
-
-### Full-Stack Developer
-**Empresa:** Logistiks
-**Ubicacion:** Ecuador (Remoto)
-**Fechas:** Abr. 2019 - Actual
-**Descripcion:**
-- Desarrollé app móvil de seguimiento logístico basada en Flutter con integración GPS en tiempo real y optimización de rutas.
-- Construí APIs backend Spring Boot gestionando operaciones de flota, programación de entregas y analítica de rendimiento de conductores.
-- Implementé arquitectura offline-first permitiendo operaciones continuas en áreas con conectividad deficiente.
 
 ### Full-Stack Developer
 **Empresa:** Telemédico
@@ -97,7 +89,7 @@ https://play.google.com/store/apps/details?id=org.zp1ke.aquapact
 **MineSweeper - Buscaminas Clásico (Jun. 2022 - Actual)**
 https://play.google.com/store/apps/details?id=com.h4j4x.minesweeper
 - Desarrollé el clásico juego Buscaminas en Flutter con interfaz moderna, tableros personalizables (6x6 a 20x20) y densidad de minas variable.
-- Integré Google Play Games Services con tablas de clasificación globales que permiten a los jugadores competir a nivel mundial.
+- Construí tablas de clasificación globales con Cloud Firestore e inicio de sesión opcional con Google, mostrando los diez mejores tiempos por tablero y manteniendo el juego completamente jugable sin cuenta.
 - Implementé múltiples temas con modo oscuro/claro, animaciones fluidas y modo de juego sin conexión.
 
 **TeditoX - Editor de Texto Plano (Sep. 2025 - Actual)**
@@ -124,7 +116,7 @@ https://github.com/touwolf/bridje-framework
 - Implementé sistema de configuración basado en anotaciones reduciendo código repetitivo en 40% comparado con configs XML.
 - Diseñé y desarrollé módulo de servicios web RESTful con generación automática de documentación OpenAPI.
 
-**JamboDB - Motor de Almacenamiento de Base de Datos Personalizada (Dec. 2021 - Ago. 2022)**
+**JamboDB - Motor de Almacenamiento de Base de Datos Personalizada (Dic. 2021 - Ago. 2022)**
 https://github.com/jambodb/jambodb-storage
 - Arquitecté motor de almacenamiento de bajo nivel con indexación B-tree y soporte de transacciones ACID para base de datos NoSQL experimental.
 - Implementé E/S de archivos mapeados en memoria y protocolo de serialización personalizado optimizando rendimiento de lectura/escritura.

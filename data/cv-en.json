@@ -9,7 +9,7 @@
     "github": "zp1ke",
     "linkedin": "zp1ke"
   },
-  "summary": "Senior Full-Stack Developer with 11+ years building scalable enterprise applications and SaaS platforms. Founded and scaled TuFacturero, a nationwide electronic invoicing platform serving thousands of daily active users across Ecuador. Currently leading EcuaFirma development at Touwolf, delivering mission-critical digital signature solutions for financial institutions and government entities. Expert in Java/Spring Boot backends, Flutter mobile apps, and React frontends. Seeking remote opportunities worldwide to leverage expertise in fintech, e-government, and high-scale distributed systems.",
+  "summary": "Senior Full-Stack Developer with 12+ years building scalable enterprise applications and SaaS platforms. Founded and scaled TuFacturero, a nationwide electronic invoicing platform serving thousands of businesses across Ecuador. Currently leading EcuaFirma development at Touwolf, delivering mission-critical digital signature solutions for financial institutions and government entities. Expert in Java/Spring Boot backends, Flutter mobile apps, and React frontends. Seeking remote opportunities worldwide to leverage expertise in fintech, e-government, and high-scale distributed systems.",
   "skills": {
     "core": "Java (Spring Boot, Hibernate, JPA) · Dart (Flutter) · JavaScript/TypeScript (React, Node.js) · SQL (PostgreSQL, MySQL) · REST APIs · Microservices",
     "cloud": "AWS (S3, Rekognition, SES) · Docker · CI/CD · Git · Linux",
@@ -28,6 +28,7 @@
         "Built cross-platform Flutter mobile app enabling secure document signing with biometric authentication and offline capabilities",
         "Implemented PKI infrastructure and certificate management system ensuring compliance with national digital signature regulations",
         "Reduced document processing time by 60% through optimized PDF rendering pipeline and asynchronous job queuing",
+        "Delivered Logistiks, a Touwolf logistics project: Flutter tracking app with real-time GPS, route optimization, and offline-first operation, backed by Spring Boot APIs for fleet operations, delivery scheduling, and driver analytics",
         "Integrated Infisical for centralized secrets and credentials management, eliminating hardcoded secrets and reducing exposure risk across all environments"
       ]
     },
@@ -42,17 +43,6 @@
         "Developed real-time SRI (tax authority) integration ensuring 99.9% uptime for mission-critical invoicing operations",
         "Designed automated billing system and subscription management handling recurring payments and usage-based pricing",
         "Achieved profitability within first year through direct sales and strategic partnerships with accounting firms"
-      ]
-    },
-    {
-      "title": "Full-Stack Developer",
-      "company": "Logistiks",
-      "location": "Ecuador (Remote)",
-      "dates": "Apr. 2019 - Present",
-      "achievements": [
-        "Developed Flutter-based logistics tracking mobile app with real-time GPS integration and route optimization",
-        "Built Spring Boot backend APIs managing fleet operations, delivery scheduling, and driver performance analytics",
-        "Implemented offline-first architecture enabling continued operations in areas with poor connectivity"
       ]
     },
     {
@@ -106,7 +96,7 @@
       "dates": "Jun. 2022 - Present",
       "achievements": [
         "Developed Flutter-based classic Minesweeper game with modern UI, customizable board sizes (6x6 to 20x20), and variable mine density",
-        "Integrated Google Play Games Services for global leaderboards enabling players to compete worldwide with best scores and times",
+        "Built global leaderboards with Cloud Firestore and optional Google sign-in, showing the ten best times per board while keeping the game fully playable without an account",
         "Implemented multiple themes with dark/light mode support, smooth animations, and offline play capabilities"
       ]
     },
